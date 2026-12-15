@@ -1,0 +1,17 @@
+// Write and run Java online using this editor.
+import java.util.*;
+class Main5 {
+    public static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+        int a=60;
+        int b=13;
+        int c=a&b;
+        System.out.println(c);
+        int d=a|b;
+        System.out.println(d);
+        int e=a^b;
+        System.out.println(e);
+        int z=~a;
+        System.out.println(z);
+    }
+}

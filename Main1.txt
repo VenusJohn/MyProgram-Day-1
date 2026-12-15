@@ -1,0 +1,17 @@
+class Main1 {
+    public static void main(String[] args) {
+      
+        int a=13;
+        int b=15;
+        int c=58;
+
+        a=a+b+c;
+        System.out.println(a);
+        b=a-(b+c);
+        System.out.println(b);
+        c=a-(b+c);
+        System.out.println(c);
+        a=a-(b+c);
+        System.out.println(a);
+    }
+}
